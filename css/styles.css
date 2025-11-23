@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --main-dark-color: #252424;
+  --main-button-bakground: #1c1a1a;
+  --card-color: #202020;
+  --primary-dark-color: #2f2f2f;
+  --primary-yellow-color: #ffc525;
+  --primary-grey-color: #d7dace;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  line-height: 1.6;
+  background: var(--main-dark-color);
+  color: #fff;
+}
+
+img {
+  max-width: 70px;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+span {
+  font-weight: 600;
+}
+
+h2 {
+  color: var(--primary-yellow-color);
+  text-transform: uppercase;
+  font-weight: 400;
+  padding: 10px 0;
+}
+
+.btn {
+  display: block;
+  background: var(--main-button-bakground);
+  color: var(--primary-yellow-color);
+  text-transform: uppercase;
+  width: calc(100% - 40px);
+  padding: 10px;
+  text-align: center;
+  border: none;
+  margin: 20px auto;
+  transition: all 0.5s ease;
+  font-weight: 400;
+}
+
+.btn:hover {
+  background: var(--primary-yellow-color);
+  color: var(--main-button-bakground);
+}
+
+/* Containers */
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  height: 100vh;
+  position: relative;
+}
+
+/* Cards */
+.card {
+  flex: 1;
+  background: var(--card-color);
+  box-shadow: 2px 8px 16px 0px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+.card .about {
+  background: var(--primary-dark-color);
+  padding: 40px 25px;
+}
+
+.card .ribbon {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  padding: 5px;
+  border-radius: 5px;
+  width: 50%;
+  text-align: center;
+  box-shadow: 2px 5px 15px 0px rgba(0, 0, 0, 0.1);
+}
+
+.card .ribbon-start {
+  background: #3a86ff;
+}
+
+.card .ribbon-business {
+  background: #8338ec;
+}
+
+.card .ribbon-enterprise {
+  background: #ff006e;
+}
+
+.card p {
+  color: var(--primary-grey-color);
+  font-size: 14px;
+}
+
+.card i {
+  color: var(--primary-yellow-color);
+}
+
+.card .features {
+  padding: 20px 25px;
+}
+
+.card .features li {
+  padding-bottom: 20px;
+  font-size: 14px;
+}
+
+.card-start:hover {
+  box-shadow: 2px 8px 16px 0px #3a86ff;
+}
+
+.card-business:hover {
+  box-shadow: 2px 8px 16px 0px #8338ec;
+}
+
+.card-enterprise:hover {
+  box-shadow: 2px 8px 16px 0px #ff006e;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+    height: auto; /* чтобы не растягивался экран */
+    gap: 20px;
+    padding: 40px 0;
+  }
+
+  .card {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .btn {
+    width: calc(100% - 40px); /* оставляем те же отступы */
+    margin: 20px auto;
+  }
+}
